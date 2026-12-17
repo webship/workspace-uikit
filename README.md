@@ -1,5 +1,9 @@
 # @webship.co/workspace-uikit
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-uikit) · [GitHub](https://github.com/webship/workspace-uikit) · [Issues](https://github.com/webship/workspace-uikit/issues) · [Releases](https://github.com/webship/workspace-uikit/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/uikit) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 UIkit for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 serves the components demo site of the [UIkit step pack](https://github.com/webship/uikit-steps) in a
 container (a page for every component, with the markup of UIkit's own test pages), the step pack
@@ -24,7 +28,7 @@ The plugin is made from the Bootstrap plugin,
 [`@webship.co/workspace-bootstrap`](https://github.com/webship/workspace-bootstrap), which serves its
 own step pack's demo site the same way.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -33,6 +37,8 @@ bash core/scripts/plugins.sh --activate uikit --with-needs    # plugins.uikit in
 bash core/scripts/plugins.sh --install uikit                  # the builder, functions, args, AI items
 bash core/scripts/plugins.sh --configure uikit                # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require uikit --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -95,6 +101,10 @@ The `workspacePlugin` block in `package.json` is the manifest the installer read
 | Getting the code | `wp core download` | `git clone` of the step pack's repository, in the web container |
 | Accounts | WP-CLI | None: a static site. `--add-users` is taken and adds nothing |
 | Testing | The WordPress pack | The UIkit pack; any other site gets it with `--add-steps uikit` |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
